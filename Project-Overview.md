@@ -1,14 +1,18 @@
 
 
 # Overview
+In the Advanced Embedded Software Development course at CU Boulder, we learnt a lot of concepts like socket communication, linux device drivers, linux build tools - buildroot and yocto, and multi-threading. In order to practically implement these learnings, we designed a Smart Car Dashboard Project with real-like applications.
 
+For this project, we are going to design a car dashboard module which can also enhance car security system. In our project, we are going to implement a face-detection feature using RaspberryPi 3B+ and camera module which will recognize the driver's face and determine whether the person is authorized to drive the car. In case of unauthorized access to the vehicle, an alert message and location of the car will be sent to the owner using a GSM and GPS module installed with RasPi. Furthermore, we will also be interfacing the OBD (On-board diagnostics) port from the car to the board. The data transferred by OBD will then be processed and displayed on a touch-screen display with a GUI (Graphical User Interface). 
+
+Our stretch goals for this project are to transfer the OBD and image data from RaspberryPi to BeagleBone Black using socket communication. The BeagleBone Black can then upload this data on a web server over internet which can be accessed from anywhere. Below is a block-diagram of our project module.
 
 
 # Target Build System
-We will use buildroot build tool for both Raspberry Pi and Beaglebone Black.
+We will use buildroot build tool for both Raspberry Pi and BeagleBone Black.
 
 # Hardware Platform
-We are planning to use one Raspberry Pi 3B+ and one Beaglebone Black for this project. Both the boards can be used with Buildroot. 
+We are planning to use one Raspberry Pi 3B+ and one BeagleBone Black for this project. Both the boards can be used with Buildroot. 
 Additional details on board bringup and setup can found here: [Supported Hardware](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Supported-Hardware).
 
 # Open Source Projects Used
@@ -36,7 +40,19 @@ We will be using the following contents previously discussed in this course:
 2. aesdsocket from assignment-5
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+Our project will contain the following new elements not taught in the coursework:
+
+- Interfacing camera module using USB protocol.
+
+- Interfacing OBD port using ELM327 Bluetooth protocol.
+
+- Interfacing touch-screen display module using SPI protocol.
+
+- Interfacing GPS and GSM module using UART protocol.
+
+- A Graphical User Interface on a touch-screen display RaspberryPi.
+
+- Setting up a web server on BeagleBone Black.
 
 # Shared Material
 N/A
@@ -60,3 +76,4 @@ Also refer to the Shared Library for additional details.
 Please find the final project schedule [here](https://github.com/cu-ecen-aeld/final-project-saloni1307/wiki/Schedule)
 
 # Future Scope
+For future developments in this project, we can use the existing GPS module on the board to design a complete working navigation system for the car. 
