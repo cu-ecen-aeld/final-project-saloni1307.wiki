@@ -50,11 +50,11 @@ Application code will be hosted in a repository at [Michelle's Repository](https
 Also refer to the Shared Library for additional details.
 
 # Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
 
 ## Team project members:
-Saloni Shah
-Michelle Christian
+   Saloni Shah
+
+   Michelle Christian
 
 # Schedule Page
 Please find the final project schedule [here](https://github.com/cu-ecen-aeld/final-project-saloni1307/wiki/Schedule)
