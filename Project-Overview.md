@@ -12,22 +12,22 @@ We are planning to use one Raspberry Pi 3B+ and one Beaglebone Black for this pr
 Additional details on board bringup and setup can found here: [Supported Hardware](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Supported-Hardware).
 
 # Open Source Projects Used
-### Linux Device Drivers
+###### Linux Device Drivers
 We will be referencing [ldd3](https://github.com/cu-ecen-aeld/ldd3) for implementing device drivers
 
-### OpenCV for Python
+###### OpenCV for Python
 We will be referencing [OpenCV](https://pypi.org/project/opencv-python/) library for image processing
 
-### OBD Library for Python
+###### OBD Library for Python
 We will be referencing [OBD](https://pypi.org/project/obd/) library to process data received from OBD port
 
-### GSM library for Python
+###### GSM library for Python
 We will be referencing [GSM](https://pypi.org/project/python-gsmmodem-new/) library for GSM support in our project
 
-### GPS library for Python
+###### GPS library for Python
 We will be referencing [GPS](https://pypi.org/project/gpxpy/#:~:text=gpxpy%20--%20GPX%20file%20parser%20This%20is%20a,on%20my%20online%20GPS%20track%20editor%20and%20organizer.) library for GPS support.
 
-### Touch Screen Display for RaspberryPi
+###### Touch Screen Display for RaspberryPi
 We will be updating this section after selecting an appropriate display for our application.
 
 # Previously Discussed Content
