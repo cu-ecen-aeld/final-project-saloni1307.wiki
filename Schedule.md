@@ -11,8 +11,8 @@
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :x:  | Saloni              | Buildroot bringup for RaspberryPi and Face-detection feature |
-| Sprint 1     | :x:       | Michelle              | Acquire and process OBD data from car |
+| Sprint 1     | :x:  | Saloni              | [Buildroot bringup on RaspberryPi and Face-detection feature](https://github.com/cu-ecen-aeld/final-project-saloni1307/issues/1) |
+| Sprint 1     | :x:       | Michelle              | [Acquire and process OBD data from car](https://github.com/cu-ecen-aeld/final-project-Mich2899/issues/1) |
 | Sprint 2     | :x:                | Saloni              | Graphical User Interface |
 | Sprint 2     | :x:       | Michelle              | Interface GSM and GPS module, GUI(Initial Setup) |
 | Sprint 3    | :x:       | Saloni              | Buildroot bringup on BeagleBone Black, socket communication from RaspberryPi to BeagleBone |
