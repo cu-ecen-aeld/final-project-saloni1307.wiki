@@ -5,7 +5,9 @@ In the Advanced Embedded Software Development course at CU Boulder, we learnt a 
 
 For this project, we are going to design a car dashboard module which can also enhance car security system. In our project, we are going to implement a face-detection feature using RaspberryPi 3B+ and camera module which will recognize the driver's face and determine whether the person is authorized to drive the car. In case of unauthorized access to the vehicle, an alert message and location of the car will be sent to the owner using a GSM and GPS module installed with RasPi. Furthermore, we will also be interfacing the OBD (On-board diagnostics) port from the car to the board. The data transferred by OBD will then be processed and displayed on a touch-screen display with a GUI (Graphical User Interface). 
 
-Our stretch goals for this project are to transfer the OBD and image data from RaspberryPi to BeagleBone Black using socket communication. The BeagleBone Black can then upload this data on a web server over internet which can be accessed from anywhere. Below is a block-diagram of our project module.
+Our stretch goals for this project are to transfer the OBD and image data from RaspberryPi to BeagleBone Black using socket communication. The BeagleBone Black can then upload this data on a web server over internet which can be accessed from anywhere. 
+
+Motivation: We got the motivation for this project from currently available fully autonomous high-end cars which have a single console to control all features available in the vehicle. Since not all of us can afford to install this device, we are trying to design our own smart car dashboard with fewer features but economical. With this project, we are aiming to understand and implement some of the most basic features in any smart car like bluetooth, wifi, graphical user interface. Below is a block-diagram of our project module.
 
 
 # Target Build System
@@ -63,7 +65,7 @@ Buildroot Repository will be hosted at [Saloni's Repository](https://github.com/
 
 Application code will be hosted in a repository at [Michelle's Repository](https://github.com/cu-ecen-aeld/final-project-Mich2899)
 
-Also refer to the Shared Library for additional details.
+Also refer to the [Shared Repo](https://github.com/cu-ecen-aeld/project-mich-saloni-shared) for additional details.
 
 # Group Overview
 
