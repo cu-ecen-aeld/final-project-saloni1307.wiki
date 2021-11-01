@@ -1,7 +1,7 @@
 
 
 # Overview
-In the Advanced Embedded Software Development course at CU Boulder, we learnt a lot of concepts like socket communication, linux device drivers, linux build tools - buildroot and yocto, and multi-threading. In order to practically implement these learnings, we designed a Smart Car Dashboard Project with real-like applications.
+In the Advanced Embedded Software Development course at CU Boulder, we learnt a lot of concepts like socket communication, linux device drivers, linux build tools - buildroot and yocto, and multi-threading. In order to practically implement these learnings, we designed a Smart Car Dashboard Project with real-life applications.
 
 For this project, we are going to design a car dashboard module which can also enhance car security system. In our project, we are going to implement a face-detection feature using RaspberryPi 3B+ and camera module which will recognize the driver's face and determine whether the person is authorized to drive the car. In case of unauthorized access to the vehicle, an alert message and location of the car will be sent to the owner using a GSM and GPS module installed with RasPi. Furthermore, we will also be interfacing the OBD (On-board diagnostics) port from the car to the board. The data transferred by OBD will then be processed and displayed on a touch-screen display with a GUI (Graphical User Interface). 
 
