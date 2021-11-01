@@ -10,6 +10,8 @@ Our stretch goals for this project are to transfer the OBD and image data from R
 Motivation: We got the motivation for this project from currently available fully autonomous high-end cars which have a single console to control all features available in the vehicle. Since not all of us can afford to install this device, we are trying to design our own smart car dashboard with fewer features but economical. With this project, we are aiming to understand and implement some of the most basic features in any smart car like bluetooth, wifi, graphical user interface. Below is a block-diagram of our project module.
 
 
+
+
 # Target Build System
 We will use buildroot build tool for both Raspberry Pi and BeagleBone Black.
 
@@ -70,9 +72,9 @@ Also refer to the [Shared Repo](https://github.com/cu-ecen-aeld/project-mich-sal
 # Group Overview
 
 ## Team project members:
-   Saloni Shah
+   Saloni Shah - Buildroot bringup, Face-detection, Graphical User Interface, Socket communication
 
-   Michelle Christian
+   Michelle Christian- OBD data processing, GSM and GPS interfacing, web server on BeagleBone Black
 
 # Schedule Page
 Please find the final project schedule [here](https://github.com/cu-ecen-aeld/final-project-saloni1307/wiki/Schedule)
