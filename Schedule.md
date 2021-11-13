@@ -13,7 +13,7 @@
 | ---------------- | -------------      | ---------------- | ---------------- |
 | Sprint 1     | :heavy_check_mark:  | Saloni              | [Buildroot bringup on RaspberryPi and Face-detection feature](https://github.com/cu-ecen-aeld/final-project-saloni1307/issues/1) |
 | Sprint 1     | :heavy_check_mark:       | Michelle              | [Acquire and process OBD data from car](https://github.com/cu-ecen-aeld/final-project-Mich2899/issues/1) |
-| Sprint 2     | :x:                | Saloni              | [Configure face detection on buildroot](https://github.com/cu-ecen-aeld/final-project-saloni1307/issues/2) |
+| Sprint 2     | 🔴 :                | Saloni              | [Configure face detection on buildroot](https://github.com/cu-ecen-aeld/final-project-saloni1307/issues/2) Blocked by https://github.com/cu-ecen-aeld/final-project-saloni1307/issues/3 |
 | Sprint 2     | :x:       | Michelle              | [Interface GSM and GPS module, GUI(Initial Setup)](https://github.com/cu-ecen-aeld/final-project-Mich2899/issues/2) |
 | Sprint 3    | :x:       | Saloni              | Buildroot bringup on BeagleBone Black, socket communication from RaspberryPi to BeagleBone |
 | Sprint 3     | :x:       | Michelle              | Web-server over internet for BeagleBone Black |
