@@ -19,5 +19,5 @@
 | Sprint 2     | :heavy_check_mark:        | Michelle              | [Interface GSM and GPS module, GUI(Initial Setup)](https://github.com/cu-ecen-aeld/final-project-Mich2899/issues/2) |
 | Sprint 3    | :heavy_plus_sign:        | Saloni              | [GUI for Car Dashboard](https://github.com/cu-ecen-aeld/final-project-saloni1307/issues/6) |
 | |:heavy_plus_sign:  | |[Drowsiness detection on buildroot] |
-| | :red_cirle: | | [Python eye-game package error] |
+| | :red_circle: | | [Python eye-game package error] |
 | Sprint 3     | :x:       | Michelle              | [Web-server over internet for BeagleBone Black](https://github.com/cu-ecen-aeld/final-project-Mich2899/issues/4) |
