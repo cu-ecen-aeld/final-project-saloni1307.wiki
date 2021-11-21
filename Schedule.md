@@ -18,6 +18,6 @@
 | |:heavy_check_mark: | | Previously also blocked by [github repo error](https://github.com/cu-ecen-aeld/final-project-saloni1307/issues/4) and [buildroot image and sd card issue](https://github.com/cu-ecen-aeld/final-project-saloni1307/issues/5) |
 | Sprint 2     | :heavy_check_mark:        | Michelle              | [Interface GSM and GPS module, GUI(Initial Setup)](https://github.com/cu-ecen-aeld/final-project-Mich2899/issues/2) |
 | Sprint 3    | :heavy_plus_sign:        | Saloni              | [GUI for Car Dashboard](https://github.com/cu-ecen-aeld/final-project-saloni1307/issues/6) |
-| |:heavy_plus_sign:  | |[Drowsiness detection on buildroot] |
-| | :red_circle: | | [Python eye-game package error] |
+| |:heavy_plus_sign:  | |[Drowsiness detection on buildroot](https://github.com/cu-ecen-aeld/final-project-saloni1307/issues/7) |
+| | :red_circle: | | [Python eye-game package error](https://github.com/cu-ecen-aeld/final-project-saloni1307/issues/8) |
 | Sprint 3     | :x:       | Michelle              | [Web-server over internet for BeagleBone Black](https://github.com/cu-ecen-aeld/final-project-Mich2899/issues/4) |
