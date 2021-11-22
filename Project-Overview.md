@@ -9,6 +9,8 @@ Our stretch goals for this project are to transfer the OBD and image data from R
 
 Motivation: We got the motivation for this project from currently available fully autonomous high-end cars which have a single console to control all features available in the vehicle. Since not all of us can afford to install this device, we are trying to design our own smart car dashboard with fewer features but economical. With this project, we are aiming to understand and implement some of the most basic features in any smart car like bluetooth, wifi, graphical user interface. Below is a block-diagram of our project module.
 
+![image(4)](https://user-images.githubusercontent.com/77704335/139620525-83eaf26b-562d-4522-8f38-4995d655f3f4.png)
+
 # Target goals:
 1. Implement face recognition 
 2. Implement obd and data analysis, Interface GPS module to locate the coordinates
@@ -18,8 +20,6 @@ Motivation: We got the motivation for this project from currently available full
 1. Implement drowsiness detection
 2. Interface GSM module (along with antenna) for remote internet access and sending data using SMS
 3. Send data to beaglebone and then over web server
-
-![image(4)](https://user-images.githubusercontent.com/77704335/139620525-83eaf26b-562d-4522-8f38-4995d655f3f4.png)
 
 
 # Target Build System
