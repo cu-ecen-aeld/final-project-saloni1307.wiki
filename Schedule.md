@@ -20,5 +20,5 @@
 | Sprint 3    | :heavy_check_mark:        | Saloni              | [GUI for Car Dashboard](https://github.com/cu-ecen-aeld/final-project-saloni1307/issues/6) |
 | |:heavy_plus_sign:  | |[Drowsiness detection on buildroot](https://github.com/cu-ecen-aeld/final-project-saloni1307/issues/7) |
 | | :red_circle: | | [Python eye-game package error](https://github.com/cu-ecen-aeld/final-project-saloni1307/issues/8) |
-| |  | | Also resolved these issues in this sprint: https://github.com/cu-ecen-aeld/final-project-saloni1307/issues/2 and https://github.com/cu-ecen-aeld/final-project-saloni1307/issues/3
+| |  | | Also resolved these issues in this sprint: [Face recognition on buildroot](https://github.com/cu-ecen-aeld/final-project-saloni1307/issues/2) and [Python package errors](https://github.com/cu-ecen-aeld/final-project-saloni1307/issues/3)
 | Sprint 3     | :x:       | Michelle              | [Web-server over internet for BeagleBone Black](https://github.com/cu-ecen-aeld/final-project-Mich2899/issues/4) |
