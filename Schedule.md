@@ -22,5 +22,5 @@
 | Sprint 3     | :heavy_check_mark:       | Michelle              | [Build GUI for obd data on raspbian and then on buildroot](https://github.com/cu-ecen-aeld/final-project-Mich2899/issues/4) | 
 | |:heavy_plus_sign: | |Blocked by rfkill error [Wifi Configuration](https://github.com/cu-ecen-aeld/final-project-Mich2899/issues/6) |
 | |:heavy_plus_sign: | |Blocked as no communication observed with the breakout board [Interface GSM module with raspberry pi over raspbian](https://github.com/cu-ecen-aeld/final-project-Mich2899/issues/5) |
-| Sprint 4    | :red_circle:        | Saloni              | [aesd socket communication between raspi and beagle bone]() |
+| Sprint 4    | :red_circle:        | Saloni              | [aesd socket communication between raspi and beagle bone](https://github.com/cu-ecen-aeld/final-project-saloni1307/issues/9) |
 | Sprint 4    | :red_circle:        | Michelle              | [Web-server over internet for BeagleBone Black](https://github.com/cu-ecen-aeld/final-project-Mich2899/issues/7) |
