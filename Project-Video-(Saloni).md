@@ -1,25 +1,33 @@
 # Overview
 
-This page provide's an overview of <studentname's> contribution to the AESD Final Project <Projectname>
+This page provide's an overview of Saloni Shah's contribution to the AESD Final Project [Smart Car Dashboard  System](https://github.com/cu-ecen-aeld/final-project-saloni1307/wiki/Project-Overview)
 
 # Video Outline
-See <TODO: insert link to video>
+See my video demonstration [here].
 
 The video demonstrates:
-* Setup of widget X
-* Connect to widget X using widget Y
-* Show feature Z of Widget X
+
+* Implementation of Face recognition program on buildroot
+* GUI support on buildroot
+* Receiving GPS data over socket from NMEA simulator 
+* Socket communication between RaspberryPi and BeagleBone Black
 
 ## Challenges
+
 My most difficult challenge when implementing this project were:
-* Challenge 1
-* Challenge 2
-* ...
+
+* Building python libraries on buildroot such as dlib, face-recognition, eye-game, pyqt5 and such
+* Modifying python programs to use libraries available in buildroot
+* Parsing GPS data received from NMEA simulator to extract useful latitude and longitude data
 
 ## Lessons Learned
+
 The most important topics I learned from this project were:
-* Lesson 1
-* Lesson 2
-* ...
+
+* Setting up buildroot on raspberrypi and Beaglebone black
+* Setting up support for opencv, face-recognition and GUI on buildroot
+* Working with python in buildroot
+* Socket communication using python
+* Multithreading programming in Python
 
 
