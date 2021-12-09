@@ -17,9 +17,14 @@ Motivation: We got the motivation for this project from currently available full
 3. Build a GUI that shows the combined output of Face detection and OBD+GPS analysis
 
 # Stretched goals
+Already implemented:
 1. Implement drowsiness detection
-2. Interface GSM module (along with antenna) for remote internet access and sending data using SMS
-3. Send data to beaglebone and then over web server
+2. Interfacing GSM module for sending data using SMS
+3. Send data to beaglebone
+
+Future Work
+1. Interface GSM module (along with antenna) for remote internet access 
+2. Send data from beaglebone over web server
 
 
 # Target Build System
