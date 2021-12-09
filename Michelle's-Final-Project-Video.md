@@ -3,7 +3,7 @@
 This page provide's an overview of Michelle's contribution to the AESD Final Project "Smart Car Dashboard"
 
 # Video Outline
-See <TODO: insert link to video>
+See my contribution to the final project here:
 
 The video demonstrates:
 * OBD-II data extraction and analysis (On-board data analysis)
