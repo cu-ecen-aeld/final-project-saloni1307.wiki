@@ -19,9 +19,12 @@
 | Sprint 2     | :heavy_check_mark:        | Michelle              | [Interface GSM and GPS module, GUI(Initial Setup)](https://github.com/cu-ecen-aeld/final-project-Mich2899/issues/2) |
 | |:heavy_check_mark: | | [GUI Research and Library Installation](https://github.com/cu-ecen-aeld/final-project-Mich2899/issues/3)
 | Sprint 3    | :heavy_check_mark:        | Saloni              | [GUI for Car Dashboard](https://github.com/cu-ecen-aeld/final-project-saloni1307/issues/6) |
-| |  | | Also resolved these issues in this sprint: [Face recognition on buildroot](https://github.com/cu-ecen-aeld/final-project-saloni1307/issues/2) and [Python package errors](https://github.com/cu-ecen-aeld/final-project-saloni1307/issues/3)
+| | :heavy_check_mark: | | Also resolved these issues in this sprint: [Face recognition on buildroot](https://github.com/cu-ecen-aeld/final-project-saloni1307/issues/2) and [Python package errors](https://github.com/cu-ecen-aeld/final-project-saloni1307/issues/3)
+| | :red_circle: | | [Python eye_game package installation error on buildroot](https://github.com/cu-ecen-aeld/final-project-saloni1307/issues/8)
+| | :red_circle: | | [Drowsiness detection code on buildroot ](https://github.com/cu-ecen-aeld/final-project-saloni1307/issues/7)
 | Sprint 3     | :heavy_check_mark:       | Michelle              | [Build GUI for obd data on raspbian and then on buildroot](https://github.com/cu-ecen-aeld/final-project-Mich2899/issues/4) | 
-| |:heavy_check_mark: | |Blocked by rfkill error [Wifi Configuration](https://github.com/cu-ecen-aeld/final-project-Mich2899/issues/6) |
-| |:heavy_check_mark: | |Blocked as no communication observed with the breakout board [Interface GSM module with raspberry pi over raspbian](https://github.com/cu-ecen-aeld/final-project-Mich2899/issues/5) |
+| |:heavy_check_mark: | |Previously blocked by rfkill error [Wifi Configuration](https://github.com/cu-ecen-aeld/final-project-Mich2899/issues/6) |
+| |:heavy_check_mark: | |Previously blocked as no communication observed with the breakout board [Interface GSM module with raspberry pi over raspbian](https://github.com/cu-ecen-aeld/final-project-Mich2899/issues/5) |
 | Sprint 4    | :heavy_check_mark: | Saloni              | [aesd socket communication between raspi and beagle bone](https://github.com/cu-ecen-aeld/final-project-saloni1307/issues/9) |
+| |:heavy_check_mark: | | [Transfer GPS data from NMEA simulator to server(RaspberryPI)](https://github.com/cu-ecen-aeld/final-project-saloni1307/issues/10)
 | Sprint 4    | :heavy_check_mark: | Michelle              | [Final GUI output along with face recognition ](https://github.com/cu-ecen-aeld/final-project-Mich2899/issues/7) |
