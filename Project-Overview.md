@@ -18,13 +18,13 @@ Motivation: We got the motivation for this project from currently available full
 
 # Stretched goals
 Already implemented:
-1. Implement drowsiness detection
-2. Interfacing GSM module for sending data using SMS
-3. Send data to beaglebone
+1. Interfacing GSM module for sending data using SMS
+2. Send data to beaglebone
 
 Future Work
 1. Interface GSM module (along with antenna) for remote internet access 
 2. Send data from beaglebone over web server
+3. Implement drowsiness detection
 
 
 # Target Build System
