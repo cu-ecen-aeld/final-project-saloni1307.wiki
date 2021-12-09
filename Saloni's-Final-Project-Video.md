@@ -3,7 +3,7 @@
 This page provide's an overview of Saloni Shah's contribution to the AESD Final Project [Smart Car Dashboard  System](https://github.com/cu-ecen-aeld/final-project-saloni1307/wiki/Project-Overview)
 
 # Video Outline
-See my video demonstration [here].
+See my video demonstration [here](https://drive.google.com/file/d/1VO451lG1xDQjb71gNybTVwPnWwFIXRJ8/view).
 
 The video demonstrates:
 
